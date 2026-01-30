@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atm 2</title>
+<link rel="stylesheet" href="./css/style.css"></head>
+<body>
+    <div class="center-div" >
+        <h1>Meezan Bank</h1>
+ <div id="errmsg">....</div>  
+
+        <div id="login-portal">
+            <h3>Login</h3>
+            <label>Account no:</label><br>
+            <input type="text" id="lAccno" placeholder="enter" class="textbox-style"   required><br>
+            <label>Pin no:</label><br>
+            <input type="text" id="lAccPin" placeholder="enter"class="textbox-style"  required><br>
+            <button id="login-btn">Login</button><br>
+            <label id="switchtoreght">Don't have an account?Register now</label>
+        </div>
+        <div id="register-portal">
+            <h3>Register</h3>
+            <label>Name;</label><br>
+            <input type="text" id="RAccname" placeholder="enter"class="textbox-style"  required><br>
+            <label>Account no:</label><br>
+            <input type="text" id="RAccno" placeholder="enter" class="textbox-style"   required><br>
+            <label>Pin no;</label><br>
+            <input type="text" id="RAccpin" placeholder="enter" class="textbox-style"  required><br>
+            <label> Confirm Pin no;</label><br>
+            <input type="text" id="RAccconfirmpin" placeholder="enter" class="textbox-style" required><br>
+            <button id="reg-btn">Register</button>
+            <label id="switchtologht">Do have an account?Login  now</label>
+        </div>
+        <br>
+        <!-- complete -->
+        <div id="portal">
+            <label id="username">,,</label>
+            <label id="totalbal">,,</label>
+
+    <div id="deposit-portal">
+        <h4>Deposit</h4>
+        <label>Enter Amount</label><br>
+        <input type="text" id="deposit-amt" class="textbox-style" required placeholder="Enter amount"><br>
+        <button id="dep-submit">Deposit</button>
+    </div><br>
+    <div id="withdraw-portal">
+        <h4>Withdraw</h4>
+        <label>Enter Amount</label><br>
+        <input type="text" id="withdraw-amt" class="textbox-style" required placeholder="Enter amount"><br>
+        <button id="dep-submit">withdraw</button>
+    </div><br>
+    <div id="transfer-portal">
+        <h4>Transfer</h4>
+        <label>Enter Amount;</label><br>
+        <input type="text" id="transfer-amt" class="textbox-style" required placeholder="Enter amount"><br>
+        <label>Enter transfer Account no;</label><br>
+        <input type="text" id="transfer-amt" class="textbox-style"  required placeholder="Enter amount"><br>
+        <button id="transfer-submit">Transfer</button>
+    </div><br>
+    <div id="options">
+        <h3>
+            please select an option</h3>
+            <button id="deposit-btn">Deposit</button>
+            <button id="withdraw-btn">wiithdraw</button>
+            <button id="transfer-btn">Transfer</button>
+        </h3>
+    </div>
+        </div>
+        </div>
+
+
+
+
+        </div>
+    </div>
+    <script src="java.js"></script>
+</body>
+</html>
